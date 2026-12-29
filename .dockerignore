@@ -1,10 +1,13 @@
 
-.venv
-.git
-__pycache__
+.venv/
+.venv-test/
+.venv-pypi/
+.git/
+__pycache__/
 *.pyc
-.pytest_cache
-.ruff_cache
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
 .env
 .env.*
 *.pem
@@ -12,4 +15,6 @@ __pycache__
 reports/
 sample_repo/
 tests/
+dist/
+build/
 .vscode/

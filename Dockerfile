@@ -15,8 +15,8 @@ COPY src/ ./src/
 
 RUN uv sync --locked --no-dev
 
-COPY test.py ./
-
 RUN mkdir -p /app/sample_repo /app/reports
 
-CMD ["/app/.venv/bin/python", "test.py"]
+ENTRYPOINT ["/app/.venv/bin/repolens"]
+
+CMD ["--repo", "/app/sample_repo", "--reports", "/app/reports"]
