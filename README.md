@@ -52,6 +52,23 @@ flowchart TD
 ```
 
 
+## Available MCP Tools
+
+RepoLens provides nine MCP tools for repository exploration, code analysis, and developer onboarding.
+
+| Tool | Description |
+|------|-------------|
+| `get_project_structure` | Explore the repository structure while excluding restricted directories. |
+| `read_file` | Read authorized source files within the configured repository. |
+| `search_code` | Search Python code using keywords and return matching line numbers. |
+| `find_todos` | Identify TODO, FIXME, and HACK comments. |
+| `analyze_dependencies` | Analyze dependencies from requirements.txt and pyproject.toml. |
+| `get_git_history` | Retrieve Git commit history with author, date, and message. |
+| `get_git_diff` | Inspect uncommitted changes or the latest commit diff. |
+| `scan_code` | Detect potential code quality and security issues using predefined patterns. |
+| `save_report` | Save AI-generated onboarding reports as Markdown files. |
+
+
 ## Installation
 
 ```bash
