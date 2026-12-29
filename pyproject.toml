@@ -1,7 +1,7 @@
 
 [project]
 name = "repolens-mcp"
-version = "0.1.1"
+version = "0.1.2"
 description = "An MCP-powered codebase assistant for repository exploration, code analysis, and developer onboarding."
 readme = "README.md"
 
