@@ -1,5 +1,12 @@
 # RepoLens – MCP Powered Codebase Assistant
 
+![Python](https://img.shields.io/badge/Python-3.14-blue)
+![MCP](https://img.shields.io/badge/MCP-FastMCP-green)
+![PyPI](https://img.shields.io/pypi/v/repolens-mcp)
+![Docker](https://img.shields.io/badge/Docker-Supported-2496ED)
+![Pytest](https://img.shields.io/badge/Testing-Pytest-orange)
+
+
 RepoLens is a local-first developer tool built using the Model Context Protocol (MCP) and FastMCP. It helps developers understand unfamiliar codebases, explore repository structures, analyze dependencies, inspect Git history, and generate structured onboarding reports through MCP-compatible AI assistants.
 
 ## Features
@@ -14,6 +21,36 @@ RepoLens is a local-first developer tool built using the Model Context Protocol 
 - Configurable repository access with filesystem restrictions
 - Claude Desktop and MCP Inspector integration
 - Docker support
+
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Developer] --> B[Claude Desktop / MCP Inspector]
+    B <-->|MCP STDIO| C[RepoLens MCP Server]
+
+    P[PyPI Package] --> C
+    Q[Docker Image] --> C
+
+    C --> D[Path Validation]
+    D --> E[Local Repository]
+
+    E --> F[Repository Exploration]
+    E --> G[Code Analysis]
+    E --> H[Dependency Analysis]
+    E --> I[Git Analysis]
+
+    F --> J[Tool Results]
+    G --> J
+    H --> J
+    I --> J
+
+    J --> C
+    B -->|Generated Report| C
+    C --> K[Markdown Report Storage]
+```
+
 
 ## Installation
 
@@ -44,3 +81,4 @@ RepoLens performs basic pattern-based code analysis and is not a comprehensive s
 ## Source Code
 
 https://github.com/preeti9311/repoLens
+
