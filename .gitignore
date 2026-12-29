@@ -1,0 +1,34 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Generated reports
+reports/
+
+# Sample repository Git metadata
+sample_repo/.git/
+
+# IDE
+.vscode/
+.idea/
+
+# Vercel
+.vercel/
