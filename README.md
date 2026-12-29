@@ -69,6 +69,27 @@ RepoLens provides nine MCP tools for repository exploration, code analysis, and 
 | `save_report` | Save AI-generated onboarding reports as Markdown files. |
 
 
+## Project Demonstration
+
+### MCP Inspector
+![MCP Inspector](assets/mcp-inspector.png)
+
+### Claude Desktop Integration
+![Claude Integration](assets/claude-integration.png)
+
+### Code Health Analysis
+![Code Analysis](assets/code-analysis.png)
+
+### Developer Onboarding Report
+![Onboarding Report](assets/onboarding-report.png)
+
+### PyPI Distribution
+![PyPI Package](assets/pypi-package.png)
+
+### Docker Hub Distribution
+![Docker Hub](assets/docker-hub.png)
+
+
 ## Installation
 
 ```bash
