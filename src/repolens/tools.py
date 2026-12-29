@@ -13,7 +13,7 @@ REPO_DIR = (BASE_DIR / "sample_repo").resolve()
 
 REPORTS_DIR = BASE_DIR / "reports"
 
-IS_VERCEL = os.getenv("VERCEL") == "1"
+
 IGNORED_DIRS = {
     ".git",
     ".venv",
@@ -39,10 +39,6 @@ MAX_RESULTS = 200
 
 def run_git(folder: str, args: list):
     """Run predefined Git commands."""
-    if IS_VERCEL:
-        raise ValueError(
-            "Git history and diff are unavailable in the cloud demo."
-        )
 
     folder = validate_path(folder)
 
@@ -503,14 +499,6 @@ def save_report(
 
         if len(content.encode("utf-8")) > MAX_FILE_SIZE:
             return "Report exceeds the allowed size limit."
-
-        if IS_VERCEL:
-            return {
-                "status": "success",
-                "message": "Report generated. Download or save it locally.",
-                "filename": filename,
-                "content": content
-        }
 
         
         REPORTS_DIR.mkdir(parents=True, exist_ok=True)
